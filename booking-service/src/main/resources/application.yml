@@ -11,10 +11,8 @@ spring:
     hibernate:
       ddl-auto: validate
 
-    properties:
-      hibernate:
 management:
-  endpoint:
+  endpoints:
     web:
       exposure:
         include: health,info
