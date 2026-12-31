@@ -6,7 +6,7 @@ COPY pom.xml .
 RUN --mount=type=cache,target=/root/.m2 \
     mvn -B -q dependency:resolve
 
-COPY src/ src/
+COPY src/ ./src/
 RUN --mount=type=cache,target=/root/.m2 \
     mvn -B -DskipTests package
 
@@ -18,7 +18,7 @@ WORKDIR /app
 RUN groupadd --gid 1001 appgroup && \
     useradd --uid 1001 --gid appgroup --no-create-home appuser
 
-COPY --from=build /app/target/LinguaRide-0.0.1-SNAPSHOT.jar /app/app.jar
+COPY --from=build /app/target/booking-service.jar app.jar
 
 USER appuser
 
