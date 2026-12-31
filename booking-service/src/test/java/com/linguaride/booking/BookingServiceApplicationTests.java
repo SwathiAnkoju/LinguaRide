@@ -1,4 +1,4 @@
-package com.swathi.linguaride.bookingservice;
+package com.linguaride.bookingservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

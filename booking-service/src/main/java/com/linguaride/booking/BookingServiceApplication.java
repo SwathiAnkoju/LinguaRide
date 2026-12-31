@@ -1,4 +1,4 @@
-package com.swathi.linguaride.bookingservice;
+package com.linguaride.bookingservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
